@@ -1,20 +1,20 @@
 {
-  "name": "propka",
-  "package": "propka",
-  "version": "1.0.0",
-  "title": "مكتبة propka — مكتبة propka للغة APL للغة APL",
-  "description": "مكتبة propka للغة APL. كلمات عربية للغة APL تلف حزمة propka.",
-  "entry": "propka_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "propka"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "propka"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-propka"
+ "name": "propka",
+ "package": "propka",
+ "version": "1.0.0",
+ "title": "مكتبة propka للغة APL",
+ "description": "مكتبة propka للغة APL. كلمات عربية للغة APL تلف حزمة propka.",
+ "entry": "propka_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "propka"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "propka"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-propka"
 }
