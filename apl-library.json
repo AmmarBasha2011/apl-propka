@@ -3,7 +3,7 @@
  "package": "propka",
  "version": "1.0.0",
  "title": "مكتبة propka للغة APL",
- "description": "مكتبة propka للغة APL. كلمات عربية للغة APL تلف حزمة propka.",
+ "description": "حساب ثوابت التأين للبروتينات بأسماء عربية: الذرّات والروابط والتنبؤ.",
  "entry": "propka_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
